@@ -25,6 +25,13 @@
         font-size: 1.6em;
       }
 
+      p {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 1em;
+        margin-bottom: 20px;
+      }
+
       .metrics-row {
         display: flex;
         justify-content: center;
@@ -197,8 +204,13 @@
     </style>
   </head>
   <body>
-    <h1>&#127968; Tableau de bord IoT – ESP32 + ThingSpeak</h1>
-
+    <h1>&#127968; Tableau de bord IoT - ESP32 + ThingSpeak</h1>
+    <p class="wokwilink">
+      🔗 lien de Wokwi:
+      <a href="https://wokwi.com/projects/468604987868692481" target="_blank"
+        >ESP32 + DHT22 + LED
+      </a>
+    </p>
     <div class="metrics-row">
       <div class="metric-card">
         <div class="label">&#127777; Température</div>
@@ -217,7 +229,7 @@
     </div>
 
     <div class="control-panel">
-      <h3>LED de contrôle – GPIO 23</h3>
+      <h3>LED de contrôle - GPIO 23</h3>
       <div class="btn-row">
         <button class="btn-on" id="btnOn" onclick="setLED(1)">
           &#128161; ALLUMER
